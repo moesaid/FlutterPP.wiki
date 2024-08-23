@@ -19,12 +19,13 @@
 3. **Security Warning:**
    - follow the screenshots
 
-<img width="870" alt="1" src="https://github.com/moesaid/FlutterPP_Public/assets/38924585/131bba35-6172-4001-be1f-5854ae171156">
-<img width="875" alt="2" src="https://github.com/moesaid/FlutterPP_Public/assets/38924585/e269ce55-6dd0-4cb6-aed3-9fc664fe3bd3">
-<img width="875" alt="3" src="https://github.com/moesaid/FlutterPP_Public/assets/38924585/926f1868-1829-43d9-b7e6-90bc51988191">
-<img width="910" alt="4" src="https://github.com/moesaid/FlutterPP_Public/assets/38924585/53e2a231-297e-4a0b-8cf6-8500b8567f85">
-<img width="910" alt="5" src="https://github.com/moesaid/FlutterPP_Public/assets/38924585/4d3da125-0557-4cec-8920-94e4d1485283">
-<img width="910" alt="6" src="https://github.com/moesaid/FlutterPP_Public/assets/38924585/4f595f53-9235-49f4-a285-94118c5e083c">
+<img width="870" alt="1" src="https://github.com/user-attachments/assets/02c76830-8edb-49b9-843c-8d4c2fd0ace1">
+<img width="875" alt="2" src="https://github.com/user-attachments/assets/48bb1070-963a-4796-924e-a1e066243233">
+<img width="875" alt="3" src="https://github.com/user-attachments/assets/a3246132-9a19-4804-bc55-a76f70f3e2e0">
+<img width="910" alt="4" src="https://github.com/user-attachments/assets/71bfd6b1-998a-418f-a258-bff54dfc3446">
+<img width="910" alt="5" src="https://github.com/user-attachments/assets/549107a4-f210-45f2-b5ed-e49c46ab13e5">
+<img width="910" alt="6" src="https://github.com/user-attachments/assets/5044fea0-787d-410c-8ae8-c45a0f515761">
+
 
 4. **Windows Network:**
  - theres some cases that experincing network limitation issue you might face this issue dirctly at sign up or login to fix this issue is to 
@@ -32,5 +33,6 @@
 - enable developer mode
  1. Toggle the Developer Mode setting, at the top of the For developers page
  2. Read the disclaimer for the setting you choose. Click Yes to accept the change.
-![developer-mode-dialog](https://github.com/moesaid/FlutterPP_Public/assets/38924585/d688c33a-5f47-4a6b-a53f-f51805472a50)
+![developer-mode-dialog](https://github.com/user-attachments/assets/da98e9bd-dd05-4b18-a985-7b0fb097b62e)
+
 
